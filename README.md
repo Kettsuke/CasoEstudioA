@@ -1,6 +1,8 @@
-# Préstamos en Línea
+# Préstamos en Línea, estilo Solventa
 
 Este proyecto es una página web para una empresa que presta dinero sin tener una oficina física. Con ella la empresa puede registrar a sus clientes y saber, de una vez, si el préstamo se aprueba o no.
+
+> **Nota:** este es un proyecto académico para la clase de desarrollo web. Usa el logo, los colores y un video de Solventa solo como ejemplo para el ejercicio. No es la página oficial de Solventa ni tiene relación con la empresa.
 
 ## Qué se puede hacer
 
