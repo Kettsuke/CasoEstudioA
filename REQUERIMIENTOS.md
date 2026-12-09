@@ -14,7 +14,7 @@ Lo que el sistema hace.
 | RF04 | Bloquear el ingreso por 1 minuto después de 3 intentos fallidos seguidos. |
 | RF05 | Abrir la segunda ventana de forma automática cuando los datos son correctos. |
 | RF06 | Mostrar en "Quiénes somos" la misión y la visión de la empresa. |
-| RF07 | Tener un botón que abra el video corporativo en YouTube. |
+| RF07 | Mostrar el video corporativo de YouTube dentro de la página, con un botón para reproducirlo. |
 | RF08 | Pedir el primer nombre, la fecha de nacimiento, la profesión y los últimos 3 salarios. |
 | RF09 | Calcular el promedio de los 3 salarios. |
 | RF10 | Aprobar el préstamo si el promedio llega a 3.000.000 de pesos y rechazarlo si es menor. |

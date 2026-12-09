@@ -121,6 +121,18 @@ button:disabled{
     display:none;
 }
 
+/* Video corporativo dentro de la página */
+.video{
+    margin-top:20px;
+    animation:aparecer .6s ease;
+}
+.video iframe{
+    width:100%;
+    aspect-ratio:16 / 9;
+    border:none;
+    border-radius:12px;
+}
+
 /* Salarios con su chulito */
 .salario{
     display:flex;

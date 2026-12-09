@@ -8,7 +8,7 @@ Primero se entra con un usuario y una contraseña. Si alguien se equivoca tres v
 
 Ya adentro hay tres pestañas:
 
-**Quiénes somos.** Aquí está la misión y la visión de la empresa, y un botón para ver el video corporativo.
+**Quiénes somos.** Aquí está la misión y la visión de la empresa, y el video corporativo, que se ve ahí mismo en la página.
 
 **Registro de cliente.** Se llena el primer nombre, la fecha de nacimiento, la profesión y los últimos tres salarios. El sistema revisa cada dato mientras se escribe. Al guardar, calcula el promedio de los salarios y lo muestra en un recuadro verde si el préstamo se aprueba o rojo si se rechaza. Cada cliente queda guardado en una tabla de histórico.
 

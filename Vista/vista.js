@@ -26,6 +26,16 @@ const Vista = {
         });
     },
 
+    // ---------- Video corporativo ----------
+    cargarVideo(url) {
+        this.$("videoCorporativo").src = url;
+    },
+
+    reproducirVideo(url) {
+        this.$("videoCorporativo").src = url + "?autoplay=1";
+        this.$("contenedorVideo").scrollIntoView({ behavior: "smooth", block: "center" });
+    },
+
     // ---------- Formulario ----------
     marcarCampo(idCampo, idError, valido, textoError) {
         const campo = this.$(idCampo);

@@ -7,8 +7,8 @@ const Modelo = {
     USUARIO: "Admin1",
     CONTRASENA: "Empresa1",
 
-    // Video corporativo
-    URL_VIDEO: "https://www.youtube.com/watch?v=SqEmV_2_e0Q",
+    // Video corporativo (dirección para mostrarlo dentro de la página)
+    URL_VIDEO: "https://www.youtube.com/embed/SqEmV_2_e0Q",
 
     // Reglas del préstamo
     SALARIO_MINIMO: 50,          // moneda mínima en Colombia

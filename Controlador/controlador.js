@@ -96,9 +96,11 @@ const Controlador = {
         Vista.$("tabRegistro").addEventListener("click", () => Vista.mostrarPestana("Registro"));
         Vista.$("tabCerrar").addEventListener("click", () => this.cerrarSesion());
 
-        // Evento del botón corporativo: abre el video en otra pestaña
+        // El video corporativo se muestra dentro de la página
+        Vista.cargarVideo(Modelo.URL_VIDEO);
+        // Evento del botón corporativo: reproduce el video ahí mismo
         Vista.$("btnVideo").addEventListener("click", () => {
-            window.open(Modelo.URL_VIDEO, "_blank");
+            Vista.reproducirVideo(Modelo.URL_VIDEO);
         });
 
         this.iniciarCalendario();
