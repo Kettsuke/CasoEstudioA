@@ -1,0 +1,20 @@
+{
+  "name": "casoestudioa",
+  "version": "1.0.0",
+  "description": "Desarrollo web para gestionar clientes de una empresa de prestamos (Caso de estudio A)",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "start": "node Servidor/servidor.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2"
+  }
+}
