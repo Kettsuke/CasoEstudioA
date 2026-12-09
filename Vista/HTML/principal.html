@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Clientes - Préstamos en Línea</title>
+    <link rel="stylesheet" href="/Vista/CSS/styles.css">
+</head>
+<body>
+    <nav class="navegador">
+        <button class="pestana activa" id="tabQuienes">Quiénes somos</button>
+        <button class="pestana" id="tabRegistro">Registro de cliente</button>
+        <button class="pestana" id="tabCerrar">Cerrar sesión</button>
+    </nav>
+
+    <!-- Pestaña 1: Quiénes somos -->
+    <section id="seccionQuienes" class="seccion">
+        <h1>Quiénes somos</h1>
+        <h2>Misión</h2>
+        <p id="mision">
+            Brindar préstamos de dinero de forma rápida, segura y 100% en línea,
+            para que nuestros clientes accedan a un crédito sin necesidad de
+            visitar una sucursal física.
+        </p>
+        <h2>Visión</h2>
+        <p id="vision">
+            Ser en el año 2030 la empresa de préstamos digitales más confiable de
+            Colombia, reconocida por su atención ágil y transparente.
+        </p>
+        <button id="btnVideo">Ver video corporativo</button>
+    </section>
+
+    <!-- Pestaña 2: Registro del cliente -->
+    <section id="seccionRegistro" class="seccion oculta">
+        <h1>Registro de cliente</h1>
+
+        <label for="nombre">Primer nombre</label>
+        <input type="text" id="nombre" placeholder="Solo letras">
+        <small id="errorNombre" class="error"></small>
+
+        <label for="fechaNacimiento">Fecha de nacimiento (día/mes/año)</label>
+        <input type="date" id="fechaNacimiento" min="1900-01-01">
+        <small id="errorFecha" class="error"></small>
+
+        <label for="profesion">Profesión</label>
+        <input type="text" id="profesion" placeholder="Ingrese la profesión">
+        <small id="errorProfesion" class="error"></small>
+
+        <label>Últimos 3 salarios (COP)</label>
+        <div class="salario">
+            <input type="number" id="salario1" min="50" placeholder="Salario 1">
+            <span id="check1" class="check"></span>
+        </div>
+        <div class="salario">
+            <input type="number" id="salario2" min="50" placeholder="Salario 2">
+            <span id="check2" class="check"></span>
+        </div>
+        <div class="salario">
+            <input type="number" id="salario3" min="50" placeholder="Salario 3">
+            <span id="check3" class="check"></span>
+        </div>
+        <small id="errorSalarios" class="error"></small>
+
+        <button id="btnGuardar">Guardar</button>
+
+        <!-- Área donde el sistema acepta o rechaza -->
+        <div id="marcoPromedio" class="marco oculta">
+            <p id="promedio"></p>
+            <p id="resultado"></p>
+        </div>
+
+        <h2>Histórico de clientes</h2>
+        <table id="tablaHistorico">
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Nombre</th>
+                    <th>Nacimiento</th>
+                    <th>Profesión</th>
+                    <th>Promedio</th>
+                    <th>Estado</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </section>
+
+    <script src="/Modelo/modelo.js"></script>
+    <script src="/Vista/vista.js"></script>
+    <script src="/Controlador/controlador.js"></script>
+</body>
+</html>

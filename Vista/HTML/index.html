@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Préstamos en Línea</title>
+    <link rel="stylesheet" href="/Vista/CSS/styles.css">
+</head>
+<body class="fondo-login">
+    <div class="contenedor">
+        <h1>Préstamos en Línea</h1>
+        <p class="subtitulo">Ingrese sus credenciales para continuar</p>
+
+        <label for="usuario">Usuario</label>
+        <input type="text" id="usuario" placeholder="Ingrese el usuario">
+
+        <label for="contrasena">Contraseña</label>
+        <input type="password" id="contrasena" placeholder="Ingrese la contraseña">
+
+        <button id="btnLogin">Ingresar</button>
+        <p id="mensajeLogin" class="mensaje"></p>
+    </div>
+
+    <script src="/Modelo/modelo.js"></script>
+    <script src="/Vista/vista.js"></script>
+    <script src="/Controlador/controlador.js"></script>
+</body>
+</html>

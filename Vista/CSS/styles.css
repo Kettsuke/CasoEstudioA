@@ -1,0 +1,199 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#eef2f7;
+    min-height:100vh;
+}
+.fondo-login{
+    background:#0b3d6b;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.contenedor{
+    background:white;
+    width:400px;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.3);
+}
+h1{
+    text-align:center;
+    color:#0b3d6b;
+    margin-bottom:10px;
+}
+h2{
+    color:#1769aa;
+    margin-top:25px;
+    margin-bottom:8px;
+}
+.subtitulo{
+    text-align:center;
+    color:#666;
+    margin-bottom:20px;
+}
+label{
+    display:block;
+    margin-top:15px;
+    margin-bottom:5px;
+    font-weight:bold;
+}
+input{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:15px;
+}
+input.invalido{
+    border-color:#d93025;
+}
+input.valido{
+    border-color:#1e8e3e;
+}
+input[type="date"]{
+    cursor:pointer;
+}
+button{
+    width:100%;
+    padding:14px;
+    margin-top:25px;
+    background:#1769aa;
+    color:white;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+}
+button:hover{
+    background:#0b3d6b;
+}
+button:disabled{
+    background:#9aa5b1;
+    cursor:not-allowed;
+}
+.mensaje{
+    margin-top:15px;
+    text-align:center;
+    font-weight:bold;
+    color:#d93025;
+}
+.error{
+    display:block;
+    min-height:16px;
+    margin-top:4px;
+    color:#d93025;
+    font-size:13px;
+}
+
+/* Navegador de pestañas */
+.navegador{
+    display:flex;
+    background:#0b3d6b;
+}
+.pestana{
+    flex:1;
+    margin:0;
+    border-radius:0;
+    background:#0b3d6b;
+}
+.pestana.activa{
+    background:#1769aa;
+}
+
+/* Secciones de cada pestaña */
+.seccion{
+    background:white;
+    max-width:650px;
+    margin:30px auto;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+}
+.seccion p{
+    line-height:1.5;
+}
+.oculta{
+    display:none;
+}
+
+/* Salarios con su chulito */
+.salario{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:8px;
+}
+.check{
+    width:30px;
+    font-size:22px;
+    font-weight:bold;
+    text-align:center;
+}
+.check.ok{
+    color:#1e8e3e;
+}
+.check.mal{
+    color:#d93025;
+}
+
+/* Marco del promedio: verde o rojo */
+.marco{
+    margin-top:25px;
+    padding:20px;
+    border:4px solid;
+    border-radius:12px;
+    text-align:center;
+    animation:aparecer .6s ease;
+}
+.marco #promedio{
+    font-size:26px;
+    font-weight:bold;
+}
+.marco #resultado{
+    margin-top:6px;
+    font-size:20px;
+    font-weight:bold;
+}
+.marco.aprobado{
+    border-color:#1e8e3e;
+    background:#e6f4ea;
+    color:#1e8e3e;
+}
+.marco.rechazado{
+    border-color:#d93025;
+    background:#fce8e6;
+    color:#d93025;
+}
+@keyframes aparecer{
+    from{ transform:scale(.8); opacity:0; }
+    to{ transform:scale(1); opacity:1; }
+}
+
+/* Tabla del histórico */
+table{
+    width:100%;
+    border-collapse:collapse;
+    font-size:14px;
+}
+th, td{
+    padding:8px;
+    border-bottom:1px solid #ddd;
+    text-align:left;
+}
+th{
+    background:#0b3d6b;
+    color:white;
+}
+td.aprobado{
+    color:#1e8e3e;
+    font-weight:bold;
+}
+td.rechazado{
+    color:#d93025;
+    font-weight:bold;
+}
